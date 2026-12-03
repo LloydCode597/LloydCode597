@@ -5,7 +5,7 @@
 ## About Me
 
 - 🌱 Currently learning **web development** and **game development**
-- 👨‍💻 Explore my projects on my [portfolio](https://lloydcode597.github.io/Portfolio/)
+- 👨‍💻 Explore my projects on my [portfolio](https://lloydcode597.github.io/lloyd-portfolio/)
 - 📫 Reach me at **[lloydallen597@gmail.com](mailto:lloydallen597@gmail.com)**
 - ⚡ Fun fact: I think I'm funny, love playing video games, and enjoy watching game analysis videos on YouTube
 
@@ -54,13 +54,6 @@
   </a>
 </p>
 
-## Featured Work
-
-Check out my latest projects and experiments on my:
-
-<a href="https://lloydcode597.github.io/lloyd-portfolio/">
-  <strong>Portfolio Website</strong>
-</a>
 
 ## GitHub Activity
 

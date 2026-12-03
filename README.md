@@ -58,7 +58,7 @@
 
 Check out my latest projects and experiments on my:
 
-<a href="https://lloydcode597.github.io/Portfolio/">
+<a href="https://lloydcode597.github.io/lloyd-portfolio/">
   <strong>Portfolio Website</strong>
 </a>
 
